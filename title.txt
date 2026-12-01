@@ -1,0 +1,1 @@
+I tried to clock in on Monday and my own rate limiter flagged me as a bot. I appealed. I denied my own appeal.
